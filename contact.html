@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biruni Campus Robotics Society | Contact</title>
+</head>
+<body>
+  <header>
+    <h1>Biruni Campus Robotics Society</h1>
+    <p>Questions, workshop ideas, or want to join the next build session?</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Contact the club</h2>
+      <p>Fill in the form below and a club coordinator will reply to your campus email address.</p>
+
+      <form action="mailto:robotics@campus.example" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Membership and visit request</legend>
+
+          <p>
+            <label for="full-name">Full name</label><br>
+            <input type="text" id="full-name" name="full-name" required minlength="2" maxlength="60">
+          </p>
+
+          <p>
+            <label for="email">Campus email</label><br>
+            <input type="email" id="email" name="email" required placeholder="name@campus.example">
+          </p>
+
+          <p>
+            <label for="visit-date">Preferred visit date</label><br>
+            <input type="date" id="visit-date" name="visit-date" required>
+          </p>
+
+          <p>
+            <label for="interest">Main interest</label><br>
+            <select id="interest" name="interest" required>
+              <option value="">Choose a topic</option>
+              <option value="electronics">Electronics and sensors</option>
+              <option value="mechanics">Mechanical design</option>
+              <option value="programming">Robot programming</option>
+              <option value="documentation">Documentation and media</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required maxlength="600"></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Send request</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Biruni Campus Robotics Society &mdash; Baran Ozakdag &copy; 2026</p>
+  </footer>
+</body>
+</html>
